@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<link rel="stylesheet" href="contact.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4dcc1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.contact-container{
+    width:90%;
+    max-width:1000px;
+    background:#fff;
+    border-radius:15px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-info{
+    background:#8b5a00;
+    color:white;
+    padding:40px;
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.contact-info p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.contact-form{
+    padding:40px;
+}
+
+.contact-form h2{
+    color:#8b5a00;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+}
+
+.input-group textarea{
+    resize:none;
+    height:120px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#8b5a00;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    background:#6d4700;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    color:white;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="contact-container">
+
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+
+        <p>📞 +252 63 8940419</p>
+
+        <p>📧 abdirahmaneid@gmail.com</p>
+
+        <p>📍 Hargeisa, Somaliland</p>
+
+        <a href="inded.html" class="back-btn">⬅ Back Home</a>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Message</h2>
+
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="Your Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" placeholder="Subject" required>
+            </div>
+
+            <div class="input-group">
+                <textarea placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

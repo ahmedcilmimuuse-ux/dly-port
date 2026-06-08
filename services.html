@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Services</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4dcc1;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.title{
+    text-align:center;
+    color:#8b5a00;
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:50px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.icon{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#8b5a00;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.7;
+}
+
+.btn{
+    display:block;
+    width:220px;
+    margin:50px auto;
+    text-align:center;
+    background:#8b5a00;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#6d4700;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">My Services</h1>
+
+    <p class="subtitle">
+        Professional services I provide for clients and businesses.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h2>Website Development</h2>
+            <p>
+                I create modern, responsive and user-friendly websites
+                using HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎨</div>
+            <h2>UI/UX Design</h2>
+            <p>
+                Designing attractive and professional user interfaces
+                that improve user experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🖌️</div>
+            <h2>Graphic Design</h2>
+            <p>
+                Creating logos, posters, banners, social media posts
+                and branding materials.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📱</div>
+            <h2>Responsive Design</h2>
+            <p>
+                Making websites work perfectly on desktop,
+                tablet and mobile devices.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h2>Website Optimization</h2>
+            <p>
+                Improving website speed, performance and
+                overall user experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🛠️</div>
+            <h2>Website Maintenance</h2>
+            <p>
+                Updating content, fixing bugs and keeping
+                websites secure and functional.
+            </p>
+        </div>
+
+    </div>
+
+    <a href="inded.html" class="btn">Back Home</a>
+
+</div>
+
+</body>
+</html>

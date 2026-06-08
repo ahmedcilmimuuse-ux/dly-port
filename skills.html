@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Skills</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4dcc1;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:50px 0;
+}
+
+h1{
+    text-align:center;
+    color:#8b5a00;
+    margin-bottom:10px;
+    font-size:50px;
+}
+
+.subtitle{
+    text-align:center;
+    margin-bottom:50px;
+    color:#555;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+}
+
+.skill-card h2{
+    color:#8b5a00;
+    margin-bottom:15px;
+}
+
+.progress{
+    width:100%;
+    height:10px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    background:#8b5a00;
+}
+
+.home-btn{
+    display:block;
+    width:200px;
+    margin:40px auto;
+    text-align:center;
+    padding:12px;
+    background:#8b5a00;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>My Skills</h1>
+
+    <p class="subtitle">
+        Here are the technologies and design skills I work with.
+    </p>
+
+    <div class="skills">
+
+        <div class="skill-card">
+            <h2>HTML</h2>
+            <p>Building semantic and responsive web pages.</p>
+            <div class="progress">
+                <span style="width:95%"></span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>CSS</h2>
+            <p>Modern layouts, animations and responsive design.</p>
+            <div class="progress">
+                <span style="width:90%"></span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>JavaScript</h2>
+            <p>Interactive and dynamic web applications.</p>
+            <div class="progress">
+                <span style="width:80%"></span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>UI Design</h2>
+            <p>Creating modern and user-friendly interfaces.</p>
+            <div class="progress">
+                <span style="width:85%"></span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>Graphic Design</h2>
+            <p>Designing logos, posters and branding materials.</p>
+            <div class="progress">
+                <span style="width:88%"></span>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="inded.html" class="home-btn">Back Home</a>
+
+</div>
+
+</body>
+</html>

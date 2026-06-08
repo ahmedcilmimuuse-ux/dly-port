@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4dcc1;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.title{
+    text-align:center;
+    font-size:50px;
+    color:#8b5a00;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:50px;
+}
+
+.blogs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.blog-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+}
+
+.blog-img{
+    height:200px;
+    background:#8b5a00;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+}
+
+.blog-content{
+    padding:20px;
+}
+
+.blog-content h2{
+    color:#8b5a00;
+    margin-bottom:10px;
+}
+
+.blog-content p{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.read-btn{
+    text-decoration:none;
+    color:#8b5a00;
+    font-weight:bold;
+}
+
+.home-btn{
+    display:block;
+    width:220px;
+    margin:50px auto;
+    text-align:center;
+    background:#8b5a00;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:8px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">My Blog</h1>
+
+    <p class="subtitle">
+        Articles about Web Development, Design and Technology.
+    </p>
+
+    <div class="blogs">
+
+        <div class="blog-card">
+            <div class="blog-img">💻</div>
+            <div class="blog-content">
+                <h2>Why Learn HTML & CSS?</h2>
+                <p>
+                    HTML and CSS are the foundation of every website.
+                    Learning them helps you build beautiful and responsive web pages.
+                </p>
+                <a href="#" class="read-btn">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <div class="blog-img">🎨</div>
+            <div class="blog-content">
+                <h2>Importance of UI Design</h2>
+                <p>
+                    A good UI design improves user experience and
+                    helps visitors interact easily with your website.
+                </p>
+                <a href="#" class="read-btn">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <div class="blog-img">⚡</div>
+            <div class="blog-content">
+                <h2>Getting Started with JavaScript</h2>
+                <p>
+                    JavaScript adds interactivity to websites,
+                    making them dynamic and engaging for users.
+                </p>
+                <a href="#" class="read-btn">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="inded.html" class="home-btn">Back Home</a>
+
+</div>
+
+</body>
+</html>
